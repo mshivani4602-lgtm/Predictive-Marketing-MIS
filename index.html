@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Predictive Marketing MIS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>📊 Predictive Marketing MIS</h1>
+  <p class="subtitle">
+    Live Instagram & YouTube Ad Performance Simulator
+  </p>
+<div class="hero">
+  <img src="images/product.jpg" alt="Product">
+</div>
+
+  <!-- INPUT SECTION -->
+  <div class="inputs">
+
+    <div class="input-card">
+      <h3>Instagram Ads</h3>
+<h3>
+  <img src="images/instagram.jpg" alt="Instagram">
+  Instagram Ads
+</h3>
+      <label>Number of Ads</label>
+      <input type="number" id="instaAds" value="1" min="0">
+
+      <label>Spend (₹)</label>
+      <input type="number" id="instaSpend" value="1000" min="0">
+    </div>
+
+    <div class="input-card">
+      <h3>YouTube Ads</h3>
+<h3>
+  <img src="images/youtube.png" alt="YouTube">
+  YouTube Ads
+</h3>
+
+      <label>Number of Ads</label>
+      <input type="number" id="ytAds" value="1" min="0">
+
+      <label>Spend (₹)</label>
+      <input type="number" id="ytSpend" value="1500" min="0">
+    </div>
+
+    <div class="input-card">
+      <h3>Product Details</h3>
+
+      <label>Product Price (₹)</label>
+      <input type="number" id="price" value="999" min="0">
+    </div>
+
+  </div>
+
+  <!-- KPI SECTION -->
+  <div class="kpis">
+
+    <div class="kpi">
+      <h4>Estimated Reach</h4>
+      <p id="reach">0</p>
+    </div>
+
+    <div class="kpi">
+      <h4>Expected Buyers</h4>
+      <p id="buyers">0</p>
+    </div>
+
+    <div class="kpi">
+      <h4>Predicted Revenue</h4>
+      <p id="revenue">₹0</p>
+    </div>
+
+    <div class="kpi">
+      <h4>ROI %</h4>
+      <p id="roi">0%</p>
+    </div>
+
+  </div>
+
+  <!-- INSIGHTS -->
+  <div class="insights" id="insightText">
+    Adjust inputs to see marketing impact
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
